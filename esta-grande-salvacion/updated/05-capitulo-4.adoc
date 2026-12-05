@@ -38,7 +38,7 @@ El Señor también muestra esto, al darle un día de visitación al mundo antigu
 "`Y dijo Jehová:
 No contenderá mi Espíritu _en_ el hombre para siempre,`" (porque así debe traducirse).^
 // lint-disable invalid-characters
-footnote:[Génesis 6:3, בָ אָ דָ ם --es decir, "`en el hombre`"]
+footnote:[Génesis 6:3, בָאָדָם --es decir, "`en el hombre`"]
 Esto evidentemente implica que Su Espíritu _sí_ contendía en el hombre,
 y que contiende en el hombre por un tiempo,
 el cual expira cuando Dios deja de contender en ellos con la intención de salvarlos.
@@ -46,7 +46,7 @@ Y es durante este día de visitación dado a todos los hombres,
 que se dice que Dios "`espera para tener piedad,`"^
 footnote:[Isaías 30:18]
 y que es "`tardo para la ira`"^
-footnote:[Éxodos 34:6; Números 14:18; Salmos 86:15; Jeremías 15:15, etc.]
+footnote:[Éxodo 34:6; Números 14:18; Salmos 86:15; Jeremías 15:15, etc.]
 para con Su creación. El apóstol Pedro dice expresamente,
 "`cuando esperaba la paciencia de Dios en los días de Noé`"^
 footnote:[1 Pedro 3:20]
@@ -177,7 +177,7 @@ footnote:[Marcos 4:25]
 Esto parece un acertijo, sin embargo, se resuelve fácilmente según esta doctrina.
 El que no tiene, no tiene porque ha perdido el tiempo de usar lo que tenía,
 y ahora es para él como nada.
-Porque Cristo usa esta expresión (Mateo 25:26) en ocasión
+Porque Cristo usa esta expresión (Mateo 25:28-29) en ocasión
 de quitarle el único talento al siervo negligente,
 y dárselo al que era diligente--el cual no era de
 ninguna manera un talento insuficiente en sí mismo,
@@ -319,7 +319,7 @@ no podría llamarse apropiadamente la Luz de Jesús. Y ciertamente,
 la Luz que ilumina al hombre no puede ser uno de
 los dones o facultades naturales de su alma,
 porque dice que "`resplandece en las tinieblas,`"^
-footnote:[2 Corintios 4:6]
+footnote:[Juan 1:5]
 y que ellas no la pueden comprender.
 Ahora,
 estas "`tinieblas`" no son otra cosa más que la condición y estado naturales del hombre,
@@ -386,14 +386,14 @@ Cirilo de Alejandría ha dicho bien con respecto a esto:
 ____
 "`Con gran diligencia y vigilancia el apóstol Juan se esfuerza
 por anticipar e impedir los pensamientos vanos de los hombres.
-Él recién había llamado al Hijo "`Luz verdadera`",
+Él recién había llamado al Hijo '`Luz verdadera`',
 y luego afirmó que todo hombre que viene a este mundo es alumbrado por Él; sí,
 y que Él estaba en el mundo y que el mundo había
 sido creado por Él. Alguien entonces podría objetar:
-"`Si la Palabra de Dios es la Luz, y esta Luz ilumina los corazones de los hombres,
+'`Si la Palabra de Dios es la Luz, y esta Luz ilumina los corazones de los hombres,
 y los lleva a la piedad y al entendimiento verdadero de las cosas;
 y si Él había estado siempre en el mundo y había sido su Creador o constructor, entonces,
-¿por qué fue desconocido para el mundo por tanto tiempo?`"
+¿por qué fue desconocido para el mundo por tanto tiempo?`'
 Podría deducirse, que debido a que Él era tan desconocido para el mundo,
 o el mundo no había sido iluminado por Él, o Cristo no era totalmente Luz.
 Pero que ningún hombre acuse a la Palabra de Dios ni a Su Luz eterna,
@@ -409,7 +409,7 @@ Pablo les ordenó a los Tesalonicenses que velaran y fueran sobrios.
 
 Por lo tanto, la falta debe ser atribuida a la iniquidad de aquellos que son iluminados,
 y no a la Luz, porque aunque el sol se levanta sobre todos, aun así,
-él que es ciego no recibe ningún beneficio de él. Nadie puede culpar el brillo del sol,
+el que es ciego no recibe ningún beneficio de él. Nadie puede culpar el brillo del sol,
 sino que deberá atribuir la causa de no ver a la ceguera;
 y este es el caso con el unigénito Hijo de Dios,
 porque Él es la Luz verdadera y despliega Su brillo sobre todos.
@@ -426,7 +426,7 @@ al no conocer a su Autor,
 ni producir el buen fruto de la iluminación desplegada sobre todos.
 Así pues, parece que ahora puede decirse verdaderamente respecto a todos,
 lo que antiguamente dijo el profeta respecto a los judíos:
-"`Esperaba yo que diese uvas buenas, pero ha dado uvas silvestres.`"
+'`Esperaba yo que diese uvas buenas, pero ha dado uvas silvestres.`'`"
 ____
 
 De esto se desprende,
@@ -451,7 +451,7 @@ sino que quedó estéril en cuanto a estos terrenos.
 Esta fue exactamente la misma Semilla que fue sembrada en la buena tierra.
 Por lo tanto, (según Cristo mismo interpreta la parábola) el miedo a la persecución,
 el engaño de las riquezas, los afanes de este mundo y los deseos de otras cosas,
-es lo que impide que esta Semilla crezca en los corazones de muchos.
+son lo que impide que esta Semilla crezca en los corazones de muchos.
 No es que ella sea insuficiente en su propia naturaleza,
 ya que es la misma que crece y prospera en los corazones de los que la reciben.
 Así que, es manifiesto que aunque no todos son salvados por ella,
@@ -494,7 +494,7 @@ se predica "`en toda criatura debajo del cielo;`"
 el mismo evangelio "`del cual fui hecho ministro.`"^
 footnote:[Colosenses 1:23,
 // lint-disable invalid-characters
-Traducción Literal __"`εν παση τη  κτισει`"__ es decir "`en toda criatura.`"
+Traducción Literal __"`ἐν πάσῃ τῇ κτίσει`"__ es decir "`en toda criatura.`"
 Ver RVG, y RV1602P]
 Porque el evangelio no es la mera declaración de cosas buenas,
 sino más bien "`el poder de Dios para salvación a todo aquel que cree.`"^
@@ -524,7 +524,7 @@ Y es por esta razón que Pablo dice en el siguiente versículo:
 "`Porque lo que se conoce acerca de Dios es evidente dentro de ellos;
 porque Dios se lo manifestó.`"^
 // lint-disable invalid-characters
-footnote:[Romanos 1:19 LBLA, y RV1602P. ἐν αὐτός, es decir "`en`" o "`dentro de ellos`"]
+footnote:[Romanos 1:19 LBLA, y RV1602P. ἐν αὐτοῖς, es decir "`en`" o "`dentro de ellos`"]
 Así entonces, lo que se puede conocer acerca de Dios, es dado a conocer por el evangelio,
 el cual fue manifestado dentro de ellos.
 Porque a estos de quienes el apóstol está hablando aquí,
@@ -657,7 +657,7 @@ La mayor parte de los padres de la iglesia ha hablado extensamente acerca de est
 Semilla, Luz y Voz salvadora, que llama a la salvación y es capaz de salvar.
 
 Clemente de Alejandría dice: "`La Palabra divina ha clamado, llamando a todos,
-conociendo bien quienes no quieren obedecer.
+conociendo bien quiénes no quieren obedecer.
 Y sin embargo, debido a que está en nuestro poder obedecer o no obedecer,
 para que nadie alegue el pretexto de la ignorancia, ella ha hecho una invitación justa,
 y sólo requiere aquello que corresponde a la capacidad y fuerza de cada persona.`"^
@@ -688,7 +688,7 @@ haciéndolos partícipes del beneficio de la muerte
 de Cristo y de la salvación comprada por Él. Y _segunda,_
 que por la obra y operación de esta misma Gracia y Luz,
 muchos han sido salvos (y algunos todavía pueden serlo),
-a quienes nunca se les ha sido predicado el evangelio externamente,
+a quienes nunca se les ha predicado el evangelio externamente,
 y quienes (debido a circunstancias inevitables) son completamente
 ignorantes de la historia externa de Cristo.
 
@@ -919,7 +919,8 @@ Si ellos le prestaran atención a Cristo de esta manera,
 hallarían que Él es como una espada aguda de dos filos en sus corazones,
 y como un fuego y un martillo que golpearía y quemaría
 todas esas cosas carnales y naturales que han amontonado,
-y haría temblar hasta el más fuerte de ellos y se volvería un verdadero "`Cuáquero.`"^
+y haría temblar hasta al más fuerte de ellos,
+que se volvería un verdadero "`Cuáquero.`"^
 footnote:[La palabra __Cuáqueros__ es una traducción de la palabra inglesa __Quakers__,
 que significa, "`los que tiemblan`" ante Dios.]
 Por desgracia, los que no están dispuestos a sentir esto ahora,
@@ -933,7 +934,7 @@ footnote:[2 Corintios 13:5]
 
 === II. La Obra de la Gracia en Aquellos Que No Han Oído
 
-Lo que queda por probar es lo siguiente; que por la operación de esta Luz y Semilla,
+Lo que queda por probar es lo siguiente: que por la operación de esta Luz y Semilla,
 algunos a quienes no se les ha predicado el Evangelio externamente,
 y que no conocen la historia de Cristo externamente, han sido salvos,
 y que otros todavía podrían serlo de la misma manera.
@@ -1109,8 +1110,8 @@ sabía que su Redentor vivía? La mayoría cree que él vivió antes de Moisés,
 entonces,
 ¿no debió haber sido la gracia interna en el corazón lo
 que le enseñaba a Job a apartarse del mal y a temer a Dios?
-Observen cómo reprendió la maldad de los hombres.
-(capítulo 24). Y después de narrar la iniquidad de ellos,
+Observen cómo reprendió la maldad de los hombres (capítulo 24).
+Y después de narrar la iniquidad de ellos,
 ¿no los condena por "`rebelarse contra la Luz,`" y por "`no conocer sus caminos,
 ni estar en sus veredas`"?^
 footnote:[Job 24:13]
@@ -1309,9 +1310,9 @@ Jesucristo revelado en nosotros--no podemos cesar de proclamar
 el Día del Señor que se ha levantado en nosotros,
 clamando junto con la mujer Samaritana: "`Venid,
 ved a Uno que me ha dicho todo cuanto he hecho.
-¿No será éste el Cristo?`"
-^
-footnote:[Juan 4:29] Esto lo hacemos para que otros puedan
+¿No será éste el Cristo?`"^
+footnote:[Juan 4:29]
+Esto lo hacemos para que otros puedan
 llegar y experimentar la misma cosa en sí mismos,
 y para que sepan que esta pequeña cosa que los reprueba en sus
 corazones (por mucho que la hayan despreciado y rechazado),
@@ -1346,8 +1347,8 @@ y seguir las cosas que son provechosas, sino que también ha puesto delante de s
 por así decirlo, una Luz palpable,
 por medio de la cual puede discernir entre las cosas
 que son viles y las cosas que son honestas.
-Algunos llaman a esta capacidad de discernir un "`poder natural`",
-otros la "`ley de la naturaleza`"; yo en verdad considero que es algo divino,
+Algunos llaman a esta capacidad de discernir un '`poder natural`',
+otros la '`ley de la naturaleza`'; yo en verdad considero que es algo divino,
 y estoy persuadido de que la naturaleza y la sabiduría nunca dicen cosas contrarias.
 Además, en esta Luz Dios nos ha dado un resumen de la ley,
 que en pocas palabras lo comprende todo, a saber: que debemos amarlo de corazón,

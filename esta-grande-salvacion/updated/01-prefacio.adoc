@@ -2,7 +2,8 @@
 
 Robert Barclay (1648-1690) fue un cuáquero escocés,
 y uno de los escritores más eminentes de la primitiva Sociedad de los Amigos.
-Su [.book-title]#Apología de la Verdadera Teología Cristiana#, fue publicada por primera vez en 1675,
+Su [.book-title]#Apología de la Verdadera Teología Cristiana# fue publicada
+por primera vez en latín en 1676,
 y llegó a ser considerada la mejor exposición y defensa de los
 principios de los cuáqueros durante los siguientes 200 años.
 
@@ -11,7 +12,7 @@ y fue educado en algunas de las mejores escuelas de la época,
 en las que su ingenio natural ganó la admiración de maestros y compañeros.
 Además del inglés, pronto dominó los idiomas griego, hebreo, francés y latín,
 y se destacó tanto en sus estudios,
-que su tío (el Rector de la Universidad Escocés en París) le ofreció hacerlo su heredero.
+que su tío (el Rector de la Universidad Escocesa en París) le ofreció hacerlo su heredero.
 Pero a los diecisiete años de edad, al entrar a una reunión del pueblo llamado cuáqueros,
 Robert Barclay dijo:
 "`Sentí un poder secreto entre ellos que tocó mi corazón.`" Y al continuar con ellos,
