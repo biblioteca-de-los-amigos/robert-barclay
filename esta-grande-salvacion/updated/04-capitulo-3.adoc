@@ -82,7 +82,7 @@ footnote:[Mateo 13:33]
 "`el evangelio predicado en toda criatura.`"^
 footnote:[Colosenses 1:23,
 // lint-disable invalid-characters
-Traducción Literal "`εν παση τη  κτισει]
+Traducción Literal "`ἐν πάσῃ τῇ κτίσει`"]
 
 [.numbered]
 _III._
@@ -212,13 +212,13 @@ durante el cual pueden ser salvos,
 no nos referimos a la duración total de vida de cada hombre--aunque para algunos,
 dicha visitación podría extenderse incluso hasta la misma hora de su muerte,
 como vemos en el ejemplo del ladrón que se convierte en la cruz.
-Mas bien,
+Más bien,
 entendemos este tiempo de visitación como una temporada en la que el Espíritu contiende
 con el hombre por la salvación de su alma (para algunos más corta y para otros más larga,
 según lo que el Señor en Su sabiduría considere apropiado),
 lo cual exonera a Dios más que suficientemente de la condenación de cada hombre.
 Además,
-es evidentemente posible que los hombres pueden seguir viviendo
+es evidentemente posible que los hombres puedan seguir viviendo
 después de que haya pasado su tiempo de visitación,
 después del cual no tienen ninguna posibilidad de salvación. Dios justamente
 permite que éstos se endurezcan como el debido castigo de su incredulidad,
@@ -287,7 +287,7 @@ footnote:[Efesios 4:24; Colosenses 3:10]
 footnote:[Gálatas 4:19]
 o "`Cristo en vosotros, la esperanza de gloria.`"^
 footnote:[Colosenses 1:27]
-Y este es ese Cristo interno, de quién tan a menudo hablamos y declaramos, predicándolo;
+Y este es ese Cristo interno, de quien tan a menudo hablamos, a quien declaramos y predicamos;
 y exhortamos a las personas a creer en la Luz y a obedecerla,
 para que puedan conocer a Cristo dentro de ellos liberándolos de todo pecado.
 
@@ -313,7 +313,7 @@ pero nosotros la conocemos y estamos conscientes de ella,
 por una verdadera y genuina experiencia.
 En verdad, es imposible que un hombre la comprenda en su sabiduría natural,
 hasta que llega a sentirla en sí mismo, y entonces,
-se da cuenta que afirmarla como un mero concepto le es de muy poco provecho.
+se da cuenta de que afirmarla como un mero concepto le es de muy poco provecho.
 Sin embargo, aunque los hombres la nieguen, somos capaces de demostrar que es verdadera,
 y que nuestra fe al respecto no carece de un fundamento sólido.
 Porque es en y por medio de esta Semilla interna y sustancial en nuestros corazones,
@@ -364,7 +364,7 @@ muchos pueden llegar a sentir la influencia de esta Semilla y Luz santa y divina
 y por medio de ella convertirse del mal al bien,
 a pesar de que no sepan nada de la venida de Cristo en la carne,
 por cuya obediencia y sufrimientos les es comprado este don.
-Y así como afirmamos que es absolutamente necesario que aquellos a quienes Dios le ha
+Y así como afirmamos que es absolutamente necesario que aquellos a quienes a Dios le ha
 placido darles el conocimiento de la historia de la aparición externa de Cristo,
 crean en ella; asimismo confesamos libremente,
 que el conocimiento externo es muy reconfortante
@@ -620,7 +620,7 @@ A esta pregunta respondemos:
 Que así como la Gracia y Luz en todos es suficiente para salvar a todos,
 y por Su propia naturaleza salvaría a todos,
 así contiende y lucha con todos para salvarlos.
-Aquel que resiste Su obra es la causa de su propia condenación; él que no la resiste,
+Aquel que resiste Su obra es la causa de su propia condenación; el que no la resiste,
 encuentra que se convierte en su salvación. De manera que, en el que se salva,
 la obra es de la Gracia y no del hombre, y esto se debe a su rendición y pasividad,
 más que a su propia actividad.
@@ -694,7 +694,7 @@ y no sólo eso, sino que a veces se apodera de ellos y les da un jalón,
 con el fin de sacarlos de su miseria; lo cual los salvará si no se resisten;
 aunque tienen la capacidad de resistirse.
 
-Estas dos analogías, ilustran en cierta medida el asunto,
+Estas dos analogías ilustran en cierta medida el asunto,
 demostrando que la Gracia de Dios alcanza a todos,
 aunque su efecto difiere según el objeto con el que se encuentre.
 Porque esta Gracia es una ministración de misericordia
